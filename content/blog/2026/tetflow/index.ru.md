@@ -13,4 +13,12 @@ tags: [2026, Игры, TetFlow]
 Первые уровни очень простые, но со временем, для достижения цели придется строить каскады из нескольких последовательных уничтожений, планировать действия на несколько ходов вперед, так как первый очевидный ход не всегда верный, а также с умом использовать бомбы и другие игровые бонусы.
 <!--more-->
 
-{{< game src="https://tetflow.com/" title="TetFlow" >}}
+<link rel="stylesheet" href="/blog/2026/tetflow/embed.css">
+<div class="game-player">
+    <iframe src="https://tetflow.com/" title="TetFlow" loading="lazy" allow="fullscreen; autoplay" allowfullscreen></iframe>
+    <div class="game-player-tools">
+        <button type="button" aria-label="На весь экран" title="На весь экран" data-exit="Выйти из полноэкранного режима" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="enter-fullscreen" d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/><path class="exit-fullscreen" d="M9 4v5H4m11-5v5h5m0 6h-5v5m-6 0v-5H4"/></svg></button>
+        <a href="https://tetflow.com/" target="_blank" rel="noopener" aria-label="Открыть TetFlow в новой вкладке" title="Открыть TetFlow в новой вкладке"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 5h6v6m0-6-9 9m-1-8H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/></svg></a>
+    </div>
+    <script src="/blog/2026/tetflow/embed.js"></script>
+</div>
