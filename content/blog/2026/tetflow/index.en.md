@@ -13,4 +13,4 @@ The basic idea is to line up three blocks of the same color horizontally, vertic
 The first few levels are very easy, but eventually you'll need to set up cascades that clear several sets of blocks in a row, plan a few moves ahead because the obvious first move isn't always the right one, and make smart use of bombs and other power-ups.
 <!--more-->
 
-{{< tetflow >}}
+{{< game src="https://tetflow.com/" title="TetFlow" >}}
