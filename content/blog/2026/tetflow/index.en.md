@@ -14,10 +14,10 @@ The first few levels are very easy, but eventually you'll need to set up cascade
 
 <link rel="stylesheet" href="/blog/2026/tetflow/embed.css">
 <div class="game-player">
-    <iframe src="https://tetflow.com/" title="TetFlow" loading="lazy" allow="fullscreen; autoplay" allowfullscreen></iframe>
+    <iframe src="https://tetflow.com/play/" title="TetFlow" loading="lazy" allow="fullscreen; autoplay" allowfullscreen></iframe>
     <div class="game-player-tools">
         <button type="button" aria-label="Enter fullscreen" title="Enter fullscreen" data-exit="Exit fullscreen" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="enter-fullscreen" d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/><path class="exit-fullscreen" d="M9 4v5H4m11-5v5h5m0 6h-5v5m-6 0v-5H4"/></svg></button>
-        <a href="https://tetflow.com/" target="_blank" rel="noopener" aria-label="Open TetFlow in a new tab" title="Open TetFlow in a new tab"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 5h6v6m0-6-9 9m-1-8H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/></svg></a>
+        <a href="https://tetflow.com/play/" target="_blank" rel="noopener" aria-label="Open TetFlow in a new tab" title="Open TetFlow in a new tab"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 5h6v6m0-6-9 9m-1-8H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/></svg></a>
     </div>
     <script src="/blog/2026/tetflow/embed.js"></script>
 </div>
